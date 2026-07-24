@@ -1,3 +1,0 @@
-date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
-17:23:58	19786/19786	---MC-	200	added ('OK')	text/html	etag:%22a3d5dcab89dd28dcb6d5898a1252ba43%22	https://apple-popup-2-1.edgeone.dev/	C:/Users/Administrator/Desktop/APPLE%20NEW%20POPUP/apple-popup-2-1.edgeone.dev/index.html	(from )
-17:23:59	1205/1205	---MCZ	404	error ('Not%20Found')	text/html	etag:%220445e4fdf1e737913bb718eca592a661%22	https://apple-popup-2-1.edgeone.dev/robots.txt		(from )
